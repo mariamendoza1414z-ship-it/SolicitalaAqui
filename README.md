@@ -1,2 +1,0 @@
-# SolicitalaAqui
-Solicítala Gratis AHORA
